@@ -16,7 +16,7 @@ to and old Pirate agend that cannot destroy other pirate boats in the basic Smar
 To make sure that that data are more accurate, it was decided to make for base pirate and for new version of the Pirate ship 3 runs each to get 100 genes.
 After running all the simulations, now it is possible to show how pirate behaviour changed from base to upgraded version. 
 So at the beggining want to show how what updated pirated preferred to get points on against basic pirates. 
-![](https://drive.google.com/file/d/11Kvohj3-ExFgxixZHGLCUXx1EV9Rdnm1/view?usp=sharing)
+![](https://drive.google.com/file/d/11Kvohj3-ExFgxixZHGLCUXx1EV9Rdnm1/view?usp=sharing)![](https://drive.google.com/file/d/11Kvohj3-ExFgxixZHGLCUXx1EV9Rdnm1/view?usp=sharing)
 
 
 
